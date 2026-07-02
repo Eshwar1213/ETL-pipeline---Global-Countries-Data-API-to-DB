@@ -40,6 +40,8 @@ The system follows a modular, highly decoupled design pattern separating computa
   [ world_data.db ]  ──► Final SQLite binary file (countries table)
 ```
 
+---
+
 ### ⚙️ Detailed Pipeline Workflow Breakdown
 
 #### 1. Extract Stage
